@@ -28,6 +28,6 @@
 
 ## Current request (Nov 24)
 - [ ] Add role-based dashboards for drivers and mechanics, with secure job/trip views and status updates.
-- [ ] Add hotel and B&B dashboard/booking workflows; lodging scope awaits the user's choice.
+- [ ] Add bookable hotel and B&B listings, guest reservations, availability, and host dashboard.
 - [ ] Add role-aware navigation and admin role management for the new operator types.
 - [ ] Verify dashboard access, data isolation, and the end-to-end booking/job workflows.
