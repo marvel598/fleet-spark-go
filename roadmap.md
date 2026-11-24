@@ -25,3 +25,9 @@
 
 ## Current request (Nov 12)
 - [ ] Deep audit and complete missing/failing Quick Ride flows: M-Pesa Daraja (0706075259), booking, rental/customer/owner/admin dashboards, maps, backend and frontend security; clarify whether “bnb dashboard” means the booking/rental dashboard.
+
+## Current request (Nov 24)
+- [ ] Add role-based dashboards for drivers and mechanics, with secure job/trip views and status updates.
+- [ ] Add hotel and B&B dashboard/booking workflows; lodging scope awaits the user's choice.
+- [ ] Add role-aware navigation and admin role management for the new operator types.
+- [ ] Verify dashboard access, data isolation, and the end-to-end booking/job workflows.
