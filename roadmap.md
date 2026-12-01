@@ -31,3 +31,7 @@
 - [ ] Add bookable hotel and B&B listings, guest reservations, availability, and host dashboard.
 - [ ] Add role-aware navigation and admin role management for the new operator types.
 - [ ] Verify dashboard access, data isolation, and the end-to-end booking/job workflows.
+
+## Current request (Dec 1)
+- [ ] Add real driving routes from a customer's entered starting point to each car's pickup location on the listings map.
+- [ ] Connect Safaricom Daraja STK Push for automatic M-Pesa booking payments; collect credentials securely and verify payment callbacks before marking bookings paid.
